@@ -8,3 +8,4 @@ age = st.slider("Age", 20, 80, 50)
 
 if st.button("Predict"):
     st.write("Low Risk")
+    
